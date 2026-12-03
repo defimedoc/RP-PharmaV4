@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Romain Poulin — Directeur Opérationnel · Pharmacien</title>
-  <meta name="description" content="Romain Poulin, Docteur en Pharmacie et Directeur Opérationnel chez Défimédoc. Expertise en direction opérationnelle, e-learning santé, formation continue officinale et management d'équipe." />
-  <meta name="keywords" content="Romain Poulin, directeur opérationnel pharmacie, Défimédoc, pharmacien manager, formation continue officinale, e-learning santé, direction opérationnelle santé, pharmacien titulaire, CPTS, interprofessionnalité" />
+  <title>Romain Poulin — Docteur en Pharmacie</title>
+  <meta name="description" content="Romain Poulin, Docteur en Pharmacie : 8 ans de titulariat, remplacements en officine, formation des professionnels de santé, exercice coordonné et bon usage du médicament." />
+  <meta name="keywords" content="Romain Poulin, pharmacien, docteur en pharmacie, pharmacien remplaçant, Yonne, Auxerre, bon usage des anti-infectieux, antibiothérapie, vaccination, TROD, formation continue officinale, CPTS, exercice coordonné" />
   <meta name="author" content="Romain Poulin" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://romainpoulin.fr/" />
 
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Romain Poulin — Directeur Opérationnel · Pharmacien" />
-  <meta property="og:description" content="Docteur en Pharmacie, Directeur Opérationnel chez Défimédoc. Formation continue officinale, management, e-learning santé." />
+  <meta property="og:title" content="Romain Poulin — Docteur en Pharmacie" />
+  <meta property="og:description" content="Docteur en Pharmacie. Officine, formation des professionnels de santé, exercice coordonné, bon usage du médicament." />
   <meta property="og:url" content="https://romainpoulin.fr/" />
   <meta property="og:locale" content="fr_FR" />
 
@@ -22,12 +22,12 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Romain Poulin",
-    "jobTitle": "Directeur Opérationnel",
+    "jobTitle": "Docteur en Pharmacie",
     "worksFor": { "@type": "Organization", "name": "Défimédoc", "url": "https://www.defimedoc.fr" },
-    "description": "Docteur en Pharmacie, Directeur Opérationnel chez Défimédoc, plateforme de formation continue officinale.",
+    "description": "Docteur en Pharmacie : officine, formation des professionnels de santé, exercice coordonné, bon usage du médicament.",
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "UFR Pharmacie, Université de Reims" },
-    "knowsAbout": ["Pharmacie officinale", "Formation continue", "E-learning santé", "Direction opérationnelle", "Salesforce", "Interprofessionnalité"],
-    "email": "mailto:romain.poulin@defimedoc.fr",
+    "knowsAbout": ["Pharmacie officinale", "Bon usage des anti-infectieux", "Vaccination", "TROD", "Interactions médicamenteuses", "Formation continue", "Exercice coordonné", "Direction opérationnelle"],
+    "email": "mailto:ADRESSE_PERSO@A_REMPLACER.fr",
     "url": "https://romainpoulin.fr"
   }
   </script>
@@ -486,6 +486,7 @@
       <ul class="nav-links">
         <li><a href="#" onclick="show('about'); return false;" id="nav-about">À propos</a></li>
         <li><a href="#" onclick="show('cv'); return false;" id="nav-cv">CV</a></li>
+        <li><a href="#" onclick="show('contact'); return false;" id="nav-contact">Contact</a></li>
       </ul>
       <div style="display:flex;align-items:center;gap:0.6rem;">
         <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Basculer le thème">
@@ -505,6 +506,7 @@
     <a href="#" onclick="show('home');  closeDrawer(); return false;" id="dr-home">Accueil</a>
     <a href="#" onclick="show('about'); closeDrawer(); return false;" id="dr-about">À propos</a>
     <a href="#" onclick="show('cv');    closeDrawer(); return false;" id="dr-cv">CV</a>
+    <a href="#" onclick="show('contact'); closeDrawer(); return false;" id="dr-contact">Contact</a>
     <div class="drawer-toggle">
       <div class="theme-toggle" onclick="toggleTheme()" role="button" aria-label="Basculer le thème">
         <span class="toggle-icon">☀️</span>
@@ -523,7 +525,7 @@
         <!-- Photo -->
         <div class="home-photo-wrap">
           <div class="home-photo-clip">
-            <img src="pp.jpg" alt="Romain Poulin, Docteur en Pharmacie et Directeur Opérationnel chez Défimédoc" />
+            <img src="pp.jpg" alt="Romain Poulin, Docteur en Pharmacie" />
             <!-- Si pp.jpg absent, remplacer la ligne ci-dessus par : -->
             <!-- <div class="home-photo-placeholder">👤</div> -->
           </div>
@@ -535,10 +537,7 @@
           <h1 class="home-name">Romain POULIN</h1>
           <span class="home-eyebrow">Docteur en Pharmacie</span>
           <p class="home-role">
-            Directeur Opérationnel · <a href="https://www.defimedoc.fr" target="_blank" rel="noopener">Défimédoc</a>
-          </p>
-          <p class="home-tagline">
-            Pharmacien d'officine reconverti dans le e-learning santé.
+            Officine · Formation des professionnels de santé · Exercice coordonné
           </p>
           <div class="home-ctas">
             <a class="btn-ghost" href="#" onclick="show('about'); return false;">
@@ -548,13 +547,15 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
               Voir mon CV
             </a>
-            
+            <a class="btn-ghost" href="#" onclick="show('contact'); return false;">
+              Me contacter
+            </a>
           </div>
           <div class="home-socials">
-            <a class="social-btn" href="mailto:romain.poulin@defimedoc.fr" title="Email" aria-label="Email">
+            <a class="social-btn" href="mailto:contact@romainpoulin.fr" title="Email" aria-label="Email">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             </a>
-            <a class="social-btn" href="https://linkedin.com" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+            <a class="social-btn" href="https://www.linkedin.com/in/romainpoulin/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
           </div>
@@ -568,10 +569,21 @@
       <h2 class="section-title">À propos</h2>
       <div class="section-divider"></div>
       <div class="about-text">
-        <p>Docteur en pharmacie diplômé en 2012, j'ai exercé huit années en tant que pharmacien titulaire à Doulaincourt (Haute-Marne), avant de transmettre mon officine en 2022 pour m'engager dans de nouveaux projets.</p>
-        <p>Depuis 2023, je consacre l'intégralité de mon activité professionnelle à <a href="https://www.defimedoc.fr" target="_blank" rel="noopener">Défimédoc</a>, plateforme e-learning dédiée à la formation continue des équipes officinales. D'abord Directeur du développement, j'occupe depuis février 2025 le poste de <strong>Directeur Opérationnel</strong> : je supervise l'ensemble des opérations — contenus pédagogiques, développement commercial, technique et administratif — et je contribue activement à la croissance de la plateforme.</p>
-        <p>Parallèlement à mes responsabilités chez Défimédoc, j'ai enrichi ma pratique par un Diplôme Universitaire en pharmacovigilance (Université de Limoges, 2023) et je poursuis un enseignement vacataire à l'UFR de Pharmacie.</p>
-        <p>Mon parcours antérieur m'a également conduit à m'investir dans l'interprofessionnalité : fondateur et président de la CPTS Centre Haute-Marne (2019–2022) et de l'ESP de Doulaincourt, j'y ai développé des compétences solides en gestion de projet, animation de réseaux et leadership pluridisciplinaire.</p>
+        <p>Docteur en pharmacie diplômé en 2012, j'ai été pharmacien titulaire à Doulaincourt (Haute-Marne) pendant huit ans, puis pharmacien remplaçant dans des officines de toute la France, de la Bretagne à l'Île-de-France.</p>
+        <p>En Haute-Marne, j'ai fondé et présidé l'ESP de Doulaincourt et la CPTS Centre Haute-Marne, et présidé le syndicat départemental des pharmaciens. J'en garde la conviction que la qualité des soins en ville se construit en réseau, entre professionnels de santé.</p>
+        <p>Depuis 2023, je contribue à la formation continue des équipes officinales chez <a href="https://www.defimedoc.fr" target="_blank" rel="noopener">Défimédoc</a>, où je suis aujourd'hui Directeur Opérationnel. J'enseigne aussi à l'UFR de Pharmacie depuis 2016.</p>
+        <p>Je me forme en continu sur le bon usage du médicament : DU de pharmacovigilance et interactions médicamenteuses (Université de Limoges), prescription vaccinale, et en 2026 une journée de la Maison de l'Infectiologie consacrée à la place du pharmacien dans le bon usage des anti-infectieux.</p>
+      </div>
+    </section>
+
+    <!-- ══ CONTACT ══ -->
+    <section id="contact" aria-label="Contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="section-divider"></div>
+      <div class="about-text">
+        <p>Vous pouvez me contacter :</p>
+  
+        <p><a class="btn-primary" href="mailto:contact@romainpoulin.fr">Écrire un mail</a></p>
       </div>
     </section>
 
@@ -600,11 +612,18 @@
 
           <div class="tl-item">
             <div class="tl-dot"></div>
+            <span class="tl-date">2022 — présent</span>
+            <h3 class="tl-title">Pharmacien Remplaçant</h3>
+            <p class="tl-org">8 officines · Yonne, Marne, Seine-et-Marne, Val-d'Oise, Corrèze, Finistère</p>
+            <p class="tl-desc">Vincelles, Joigny, Marly-la-Ville, Provins, Bugeat, Plogoff, Reims, Pargny-lès-Reims.</p>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
             <span class="tl-date">2014 — 2022</span>
             <h3 class="tl-title">Pharmacien Titulaire</h3>
             <p class="tl-org">Pharmacie Poulin — Doulaincourt (52)</p>
             <p class="tl-desc">Gestion complète d'une officine, incluant un transfert et modernisation des locaux en 2015. Huit années d'exercice libéral.</p>
-            <div class="tl-sub">Pharmacien remplaçant · 2022–2024 — Vincelles, Joigny, Marly-la-Ville, Provins, Bugeat, Plogoff, Reims, Parigny-lès-Reims</div>
           </div>
 
           <div class="tl-item">
@@ -612,11 +631,12 @@
             <span class="tl-date">2016 — présent</span>
             <h3 class="tl-title">Enseignant Vacataire</h3>
             <p class="tl-org">UFR Pharmacie · IFSI Chaumont (2020–2022)</p>
+            <p class="tl-desc">PERFADOM, structures d'exercice coordonné, dispositifs médicaux connectés.</p>
           </div>
 
         </div>
 
-        <p class="engagement-title">Engagement associatif</p>
+        <p class="engagement-title">Engagement associatif et syndical</p>
         <div class="engagement-grid">
           <div class="eng-card">
             <span class="eng-date">2019 — 2022</span>
@@ -644,6 +664,14 @@
           <div>
             <p class="block-label">Diplômes &amp; formations</p>
             <div class="timeline">
+
+              <div class="tl-item">
+                <div class="tl-dot current"></div>
+                <span class="tl-date">Déc. 2026</span>
+                <h4 class="tl-title">Place du pharmacien dans le bon usage des anti-infectieux <span class="tl-badge">1 jour</span></h4>
+                <p class="tl-org">Maison de l'Infectiologie, Paris · programme DPC</p>
+                <p class="tl-desc">Regard croisé pharmacien / infectiologue : TROD, place des pharmaciens dans les EMA, vaccination, réseaux pluriprofessionnels</p>
+              </div>
 
               <div class="tl-item">
                 <div class="tl-dot"></div>
@@ -697,8 +725,34 @@
             <p class="block-label">Compétences</p>
 
             <div class="skill-group">
-              <p class="skill-group-label">Maîtrisé</p>
+              <p class="skill-group-label">Métier</p>
               <div class="skill-tags">
+                <span class="skill-tag">Dispensation &amp; analyse d'ordonnance</span>
+                <span class="skill-tag">Interactions médicamenteuses</span>
+                <span class="skill-tag">Bon usage des anti-infectieux</span>
+                <span class="skill-tag">Vaccination</span>
+                <span class="skill-tag">TROD angine</span>
+                <span class="skill-tag">Éducation thérapeutique</span>
+                <span class="skill-tag">Exercice coordonné</span>
+                <span class="skill-tag">Formation de professionnels</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <p class="skill-group-label">Logiciels officinaux maîtrisés</p>
+              <div class="skill-tags">
+                <span class="skill-tag">LGPI</span>
+                <span class="skill-tag">Crystal Infosoft</span>
+                <span class="skill-tag">Pharmaland</span>
+                <span class="skill-tag">Win pharma</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <p class="skill-group-label">Outils maîtrisés</p>
+              <div class="skill-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL</span>
                 <span class="skill-tag">HTML5 / CSS3</span>
                 <span class="skill-tag">Salesforce</span>
                 <span class="skill-tag">Photoshop</span>
@@ -713,9 +767,7 @@
             <div class="skill-group">
               <p class="skill-group-label">Notions</p>
               <div class="skill-tags">
-                <span class="skill-tag outline">Python</span>
                 <span class="skill-tag outline">Java</span>
-                <span class="skill-tag outline">MySQL</span>
                 <span class="skill-tag outline">PHP</span>
               </div>
             </div>
@@ -738,17 +790,17 @@
   </main>
 
   <footer>
-    © 2023 – 2025 Romain Poulin · Docteur en Pharmacie · Directeur Opérationnel Défimédoc
+    © 2023 – 2026 Romain Poulin · Docteur en Pharmacie
   </footer>
 
   <script>
-    const SECTIONS = ['home','about','cv'];
-    const NAV_IDS  = { about: 'nav-about', cv: 'nav-cv' };
+    const SECTIONS = ['home','about','contact','cv'];
+    const NAV_IDS  = { about: 'nav-about', cv: 'nav-cv', contact: 'nav-contact' };
 
     function show(id) {
       SECTIONS.forEach(s => document.getElementById(s)?.classList.toggle('active', s === id));
       Object.entries(NAV_IDS).forEach(([sec, nid]) => document.getElementById(nid)?.classList.toggle('active', sec === id));
-      ['home','about','cv'].forEach(s => document.getElementById('dr-' + s)?.classList.toggle('active', s === id));
+      SECTIONS.forEach(s => document.getElementById('dr-' + s)?.classList.toggle('active', s === id));
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
