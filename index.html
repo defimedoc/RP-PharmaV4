@@ -27,7 +27,6 @@
     "description": "Docteur en Pharmacie : officine, formation des professionnels de santé, exercice coordonné, bon usage du médicament.",
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "UFR Pharmacie, Université de Reims" },
     "knowsAbout": ["Pharmacie officinale", "Bon usage des anti-infectieux", "Vaccination", "TROD", "Interactions médicamenteuses", "Formation continue", "Exercice coordonné", "Direction opérationnelle"],
-    "email": "mailto:ADRESSE_PERSO@A_REMPLACER.fr",
     "url": "https://romainpoulin.fr"
   }
   </script>
@@ -552,7 +551,7 @@
             </a>
           </div>
           <div class="home-socials">
-            <a class="social-btn" href="mailto:contact@romainpoulin.fr" title="Email" aria-label="Email">
+            <a class="social-btn js-mail" href="#" title="Email" aria-label="Email">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             </a>
             <a class="social-btn" href="https://www.linkedin.com/in/romainpoulin/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
@@ -581,9 +580,9 @@
       <h2 class="section-title">Contact</h2>
       <div class="section-divider"></div>
       <div class="about-text">
-        <p>Vous pouvez me contacter :</p>
-  
-        <p><a class="btn-primary" href="mailto:contact@romainpoulin.fr">Écrire un mail</a></p>
+        <p><strong>Remplacements en officine</strong> dans l'Yonne, autour d'Auxerre.</p>
+        <p>Disponible pour des remplacements courts, de quelques jours.</p>
+        <p><a class="btn-primary js-mail" href="#">Écrire un mail</a></p>
       </div>
     </section>
 
@@ -835,6 +834,12 @@
       document.getElementById('nav-drawer').classList.remove('open');
       document.getElementById('burger-btn').setAttribute('aria-expanded', false);
     }
+    // Adresse reconstituée au clic : absente du code HTML, pour limiter la collecte par les robots
+    document.querySelectorAll('.js-mail').forEach(el => el.addEventListener('click', e => {
+      e.preventDefault();
+      const u = 'contact', d = ['romainpoulin', 'fr'].join('.');
+      window.location.href = 'mai' + 'lto:' + u + String.fromCharCode(64) + d;
+    }));
     window.addEventListener('resize', () => { if (window.innerWidth > 680) closeDrawer(); });
   </script>
 
